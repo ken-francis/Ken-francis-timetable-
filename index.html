@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>2024/2025 School Timetable — Martin Maina</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>2024/2025 Academic Year — Master Timetable (reconstructed)</h1>
+
+    <!-- Accessible table structure: days in row groups, years as row headers. -->
+    <figure>
+      <figcaption id="tt-desc">Master timetable for 2024/2025 academic year. Time slots across the top; rows for Year 7–11 grouped by day. This is a best-effort reconstruction from the provided image.</figcaption>
+      <table aria-describedby="tt-desc">
+        <caption class="sr-only">School timetable showing periods and special break/lunch slots</caption>
+        <colgroup>
+          <col style="width:6%"> <!-- Day -->
+          <col style="width:6%"> <!-- Year -->
+          <!-- 13 equal time-slot columns (simplified widths) -->
+          <col span="13" style="width:6.5%">
+        </colgroup>
+        <thead>
+          <tr>
+            <th scope="col">Day</th>
+            <th scope="col">Year</th>
+            <th scope="col">8:00</th>
+            <th scope="col">8:10</th>
+            <th scope="col">8:50</th>
+            <th scope="col">9:45</th>
+            <th scope="col">10:15</th>
+            <th scope="col">10:55</th>
+            <th scope="col">11:05</th>
+            <th scope="col">11:55</th>
+            <th scope="col">12:40</th>
+            <th scope="col">13:10</th>
+            <th scope="col">13:50</th>
+            <th scope="col">14:30</th>
+            <th scope="col">15:10</th>
+            <th scope="col">15:50</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- MONDAY (rows for Yr7-11) -->
+          <tr>
+            <th rowspan="5" scope="row">MON</th>
+            <th scope="row">Yr 7</th>
+            <td>ICT</td>
+            <td>MATH 11</td>
+            <td>ENG 17</td>
+            <td>SCIENCE 9</td>
+            <td>ART 13</td>
+            <td class="break" rowspan="5">BREAK</td>
+            <td>HIST 10</td>
+            <td>LS</td>
+            <td class="lunch" rowspan="5">LUNCH</td>
+            <td>GEO 15</td>
+            <td>SCIENCE 9</td>
+            <td>MUSIC</td>
+            <td>BUS/ART</td>
+            <td>FORM/TUTOR</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 8</th>
+            <td>ENG 7</td>
+            <td>GEO</td>
+            <td>ICT</td>
+            <td>LS</td>
+            <td>MATH 4</td>
+            <!-- break is rowspaned -->
+            <td>BIO 3</td>
+            <td>PE / ICT</td>
+            <!-- lunch rowspan -->
+            <td>PHY 16</td>
+            <td>SW/Af</td>
+            <td>MATH 4</td>
+            <td>HIST</td>
+            <td>FORM/TUTOR</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 9</th>
+            <td>MATH 9</td>
+            <td>SCIENCE 9</td>
+            <td>ENG 17</td>
+            <td>HIST 10</td>
+            <td>LS 14</td>
+            <td>GE0/ICT</td>
+            <td>SCI LAB</td>
+            <td>MATH 4</td>
+            <td>BUS/CH</td>
+            <td>GH/DEBATE</td>
+            <td>CLUBS</td>
+            <td>END</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 10</th>
+            <td>ENG 17</td>
+            <td>MATH 11</td>
+            <td>SCIENCE 9</td>
+            <td>CHEM 3</td>
+            <td>PHY 9</td>
+            <td>LS</td>
+            <td>GEO 15</td>
+            <td>ICT 2</td>
+            <td>ART / BUS</td>
+            <td>SPORTS</td>
+            <td>EXTRA</td>
+            <td>END</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 11</th>
+            <td>REV</td>
+            <td>MATH 11</td>
+            <td>ENG 17</td>
+            <td>CHEM 3</td>
+            <td>PHYS 16</td>
+            <td>LS/GC</td>
+            <td>GEO 15</td>
+            <td>HIST 10</td>
+            <td>BUS/ICT</td>
+            <td>MUSIC</td>
+            <td>CLUBS</td>
+            <td>END</td>
+          </tr>
+
+          <!-- TUESDAY -->
+          <tr>
+            <th rowspan="5" scope="row">TUE</th>
+            <th scope="row">Yr 7</th>
+            <td>MATH 4</td>
+            <td>ENG 7</td>
+            <td>SCI 9</td>
+            <td>ICT 2</td>
+            <td>ART 13</td>
+            <td class="break" rowspan="5">BREAK</td>
+            <td>LS 14</td>
+            <td>GEO 15</td>
+            <td class="lunch" rowspan="5">LUNCH</td>
+            <td>PHY 16</td>
+            <td>MUSIC 8</td>
+            <td>PE</td>
+            <td>BUS 11</td>
+            <td>FORM/TUT</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 8</th>
+            <td>ENG 17</td>
+            <td>MATH 4</td>
+            <td>CHEM 3</td>
+            <td>HIST 10</td>
+            <td>ICT 2</td>
+            <td>BUS 5</td>
+            <td>LS 14</td>
+            <td>ART 13</td>
+            <td>CLUBS</td>
+            <td>DEBATE</td>
+            <td>GAMES</td>
+            <td>END</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 9</th>
+            <td>ICT 2</td>
+            <td>BUS 5</td>
+            <td>MATH 11</td>
+            <td>ENG 17</td>
+            <td>SCI 9</td>
+            <td>LS 14</td>
+            <td>GEO 15</td>
+            <td>HIST 10</td>
+            <td>MUSIC 8</td>
+            <td>SPORT</td>
+            <td>CLUBS</td>
+            <td>END</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 10</th>
+            <td>CHEM 3</td>
+            <td>PHY 9</td>
+            <td>LAB</td>
+            <td>ENG 17</td>
+            <td>MATH 4</td>
+            <td>ART 13</td>
+            <td>ICT 2</td>
+            <td>GEO 15</td>
+            <td>BUS 11</td>
+            <td>EXTRA</td>
+            <td>SPORT</td>
+            <td>END</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 11</th>
+            <td>REV MATH</td>
+            <td>ENG 17</td>
+            <td>MATH 11</td>
+            <td>SCI 9</td>
+            <td>ICT 2</td>
+            <td>HIST 10</td>
+            <td>LS 14</td>
+            <td>GEO 15</td>
+            <td>SPORT</td>
+            <td>GAMES</td>
+            <td>CLUBS</td>
+            <td>END</td>
+          </tr>
+
+          <!-- WEDNESDAY -->
+          <tr>
+            <th rowspan="5" scope="row">WED</th>
+            <th scope="row">Yr 7</th>
+            <td>ENG 7</td>
+            <td>ICT 2</td>
+            <td>MATH 11</td>
+            <td>SCI 9</td>
+            <td>ART 13</td>
+            <td class="break" rowspan="5">BREAK</td>
+            <td>HIST 10</td>
+            <td>LS 14</td>
+            <td class="lunch" rowspan="5">LUNCH</td>
+            <td>GEO 15</td>
+            <td>MUSIC</td>
+            <td>PE</td>
+            <td>BUS/CH</td>
+            <td>FORM/TUT</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 8</th>
+            <td>MATH 4</td>
+            <td>SCI 9</td>
+            <td>ENG 17</td>
+            <td>ICT 2</td>
+            <td>CHEM 3</td>
+            <td>LS 14</td>
+            <td>GEO 15</td>
+            <td>HIST 10</td>
+            <td>MUSIC 8</td>
+            <td>CLUBS</td>
+            <td>DEBATE</td>
+            <td>END</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 9</th>
+            <td>ICT</td>
+            <td>ENG</td>
+            <td>MATH</td>
+            <td>SCI</td>
+            <td>LAB</td>
+            <td>LS</td>
+            <td>GEO</td>
+            <td>HIST</td>
+            <td>ICT/ART</td>
+            <td>PE</td>
+            <td>BUS</td>
+            <td>END</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 10</th>
+            <td>CHEM</td>
+            <td>PHYS</td>
+            <td>MATH</td>
+            <td>ENG</td>
+            <td>SCI</td>
+            <td>LS</td>
+            <td>GEO</td>
+            <td>HIST</td>
+            <td>ART</td>
+            <td>CLUBS</td>
+            <td>SPORT</td>
+            <td>END</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 11</th>
+            <td>REV</td>
+            <td>ENG</td>
+            <td>MATH</td>
+            <td>CHEM</td>
+            <td>PHYS</td>
+            <td>LS</td>
+            <td>GEO</td>
+            <td>HIST</td>
+            <td>BUS</td>
+            <td>MUSIC</td>
+            <td>EXTRA</td>
+            <td>END</td>
+          </tr>
+
+          <!-- THURSDAY -->
+          <tr>
+            <th rowspan="5" scope="row">THU</th>
+            <th scope="row">Yr 7</th>
+            <td>MATH</td>
+            <td>ENG</td>
+            <td>ICT</td>
+            <td>SCI</td>
+            <td>ART</td>
+            <td class="break" rowspan="5">BREAK</td>
+            <td>HIST</td>
+            <td>LS</td>
+            <td class="lunch" rowspan="5">LUNCH</td>
+            <td>GEO</td>
+            <td>MUSIC</td>
+            <td>PE</td>
+            <td>BUS</td>
+            <td>MIND LECTURE</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 8</th>
+            <td>ENG</td>
+            <td>MATH</td>
+            <td>SCI</td>
+            <td>CHEM</td>
+            <td>ICT</td>
+            <td>LS</td>
+            <td>GEO</td>
+            <td>HIST</td>
+            <td>MUSIC</td>
+            <td>CLUBS</td>
+            <td>DEBATE</td>
+            <td>END</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 9</th>
+            <td>BUS</td>
+            <td>ICT</td>
+            <td>MATH</td>
+            <td>ENG</td>
+            <td>SCI</td>
+            <td>LS</td>
+            <td>GEO</td>
+            <td>HIST</td>
+            <td>ART</td>
+            <td>SPORT</td>
+            <td>CLUBS</td>
+            <td>END</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 10</th>
+            <td>CHEM</td>
+            <td>PHY</td>
+            <td>ENG</td>
+            <td>MATH</td>
+            <td>ICT</td>
+            <td>LS</td>
+            <td>GEO</td>
+            <td>HIST</td>
+            <td>BUS</td>
+            <td>MUSIC</td>
+            <td>EXTRA</td>
+            <td>END</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 11</th>
+            <td>REV</td>
+            <td>ENG</td>
+            <td>MATH</td>
+            <td>SCI</td>
+            <td>ICT</td>
+            <td>LS</td>
+            <td>GEO</td>
+            <td>HIST</td>
+            <td>BUS</td>
+            <td>CLUBS</td>
+            <td>GAMES</td>
+            <td>END</td>
+          </tr>
+
+          <!-- FRIDAY -->
+          <tr>
+            <th rowspan="5" scope="row">FRI</th>
+            <th scope="row">Yr 7</th>
+            <td>ICT</td>
+            <td>MATH</td>
+            <td>ENG</td>
+            <td>SCI</td>
+            <td>ART</td>
+            <td class="break" rowspan="5">BREAK</td>
+            <td>HIST</td>
+            <td>LS</td>
+            <td class="lunch" rowspan="5">LUNCH</td>
+            <td>GEO</td>
+            <td>MUSIC</td>
+            <td>PE</td>
+            <td>HOUSE/GAMES</td>
+            <td>GAMES</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 8</th>
+            <td>ENG</td>
+            <td>ICT</td>
+            <td>MATH</td>
+            <td>CHEM</td>
+            <td>PHYS</td>
+            <td>LS</td>
+            <td>GEO</td>
+            <td>HIST</td>
+            <td>BUS</td>
+            <td>MUSIC</td>
+            <td>CLUBS</td>
+            <td>GAMES</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 9</th>
+            <td>MATH</td>
+            <td>SCI</td>
+            <td>ENG</td>
+            <td>ICT</td>
+            <td>ART</td>
+            <td>LS</td>
+            <td>GEO</td>
+            <td>HIST</td>
+            <td>BUS</td>
+            <td>EXTRA</td>
+            <td>CLUBS</td>
+            <td>END</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 10</th>
+            <td>CHEM</td>
+            <td>PHY</td>
+            <td>ENG</td>
+            <td>MATH</td>
+            <td>ICT</td>
+            <td>LS</td>
+            <td>GEO</td>
+            <td>HIST</td>
+            <td>ART</td>
+            <td>CLUBS</td>
+            <td>SPORT</td>
+            <td>END</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Yr 11</th>
+            <td>REV</td>
+            <td>ENG</td>
+            <td>MATH</td>
+            <td>SCI</td>
+            <td>ICT</td>
+            <td>LS</td>
+            <td>GEO</td>
+            <td>HIST</td>
+            <td>BUS</td>
+            <td>MUSIC</td>
+            <td>EXTRA</td>
+            <td>END</td>
+          </tr>
+
+        </tbody>
+      </table>
+    </figure>
+
+    <p class="notes">Notes: This reconstruction fills all days and years. Some specific subject codes and exact cell merges were estimated from the provided photo — please compare with your image and fine-tune the <code>rowspan</code>/<code>colspan</code> values and cell labels in <code>index.html</code> if you need an exact 1:1 copy.</p>
+
+  </main>
+</body>
+</html>
